@@ -33,7 +33,11 @@ input,select,textarea{width:100%;padding:9px;border:1px solid #cbd5e1;border-rad
 #pr{display:none}
 @media(max-width:800px){.mn{margin-left:0}aside{transform:translateX(-100%)}body.op aside{transform:none}.dg,.dg2,.dt,.sm,.lg{grid-template-columns:1fr}.lgl{display:none}}
 @media print{#app,#md{display:none!important}#pr{display:block;color:#000;font:12px serif}body{background:#fff}#pr table{width:100%}#pr th,#pr td{border:1px solid #444;padding:3px 5px}#pr th{background:#eee;color:#000}.kop{display:flex;gap:12px;align-items:center;border-bottom:3px double #000;padding-bottom:8px;margin-bottom:12px}.kop img{height:64px}.kop div{flex:1;text-align:center}.ttd{display:flex;justify-content:space-between;margin-top:30px;page-break-inside:avoid}#pr h3{margin:14px 0 4px}}
-</style></head><body><div id="app"></div><div id="md"><div id="mb"></div></div><div id="pr"></div>
+@media(max-width:800px){main{padding:14px}h1{font-size:22px}.sub{font-size:13px}header{padding:0 12px;gap:8px}header b{font-size:13px;line-height:1.2}header #clk{font-size:11px;text-align:right}
+.sg{grid-template-columns:1fr 1fr;gap:10px}.sc{padding:12px;gap:10px}.sc .ic,.hc .ic{width:38px;height:38px;font-size:18px}.sc small{font-size:11px}.sc b{font-size:22px}.sc em{font-size:10px}
+.hub{grid-template-columns:1fr 1fr;gap:10px}.hc{padding:14px 8px;gap:3px}.hc b{font-size:13px}.hc small{font-size:11px}.hc em{font-size:11px}
+.hero{padding:14px}.hero h1{font-size:22px}.hero div{font-size:14px!important}.pill{font-size:11px;padding:2px 10px}.card{padding:14px}.dg,.dg2{gap:10px}}
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script></head><body><div id="app"></div><div id="md"><div id="mb"></div></div><div id="pr"></div>
 <script>
 const HARI=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],$=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
